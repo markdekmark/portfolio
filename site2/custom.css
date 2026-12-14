@@ -1,0 +1,681 @@
+        *{
+    border : solid 0px black;
+    }
+
+   body{
+        margin:0px;
+        padding: 0px;
+    } 
+
+    @font-face {
+    font-family: japan;
+    src: url("fonts/japan.ttf");
+    }
+    .lightbox{
+        width: 100 vw;
+        height: 100 vh;
+        background: rgba(255, 255, 255, 0);
+        position: fixed;
+        z-index: 102;
+        top: 0px;
+        left: 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 5px;
+        color: #5A5040;
+    } 
+    .lightbox_notification{
+        width: 100px;
+        height: 50px;
+        background: #00aaff;
+        border-radius: 10px;
+        padding: 20px;
+        position: relative;
+    } 
+    .closeBtn{
+        position: absolute;
+        top: 10px;
+        right: 10px;
+    } 
+    .closeBtn:hover{
+        cursor:pointer;
+    } 
+
+
+    .grid-container{
+        display: grid;
+        min-height: 100vh;
+        grid-template-rows: auto auto auto auto auto;
+        grid-template-columns: 1fr;
+        font-family: japan;
+    } 
+
+/*Nav section*/
+
+.nav{
+    grid-template-columns: 1fr auto 1fr;
+    list-style: none;
+    padding: 24px;
+    gap: 32px;
+    margin: 0px;
+    display: grid;
+    align-items: center;
+    border: none;
+    position: relative;
+}
+.nav ul{
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+    gap: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: none;
+    top: 50px;
+}
+
+nav ul li{
+flex-grow: 1;
+text-align:center;
+margin: 10px;
+border: none;
+}
+
+nav a{
+border: none;
+}
+
+.name{
+border: none;
+color: #7D33B4;
+font-size: 64px;
+}
+
+.navR{
+position: relative;
+top: 20px
+}
+.navL{
+position: relative;
+top: 20px;
+}
+
+/*Hero section*/
+
+.hero{
+        min-width: 0;
+        position:relative
+ } 
+    .hero img{
+        display: block;
+        width: 100%;
+        height: auto
+    } 
+    .haiku{
+        position: absolute;
+        top: 30%;
+        left: 4%;
+        width: 30%;
+        margin: 0;
+        padding: 0;
+        font-size: 24px; 
+        line-height: 1.4;
+        border: none
+        } 
+
+    .learn{
+        position: absolute;
+        top: 30%;
+        right: 1%;
+        width: 30%;
+        color: #FFBF00;
+        background-color: #7D33B4;
+        padding: 24px 28px;
+        font-size: 24px; 
+        text-align: center;
+        border-radius: 5px;
+    } 
+    .learn:hover{
+        background: rgba(115, 0, 255, 0.3)
+    } 
+
+    .about{
+        min-width: 0;
+    } 
+    .about img{
+        display: block;
+        width: 100%;
+        height: auto
+    } 
+
+
+ /* About section*/
+    .learn{
+        position: absolute;
+        top: 30%;
+        right: 1%;
+        width: 30%;
+        color: #FFBF00;
+        background-color: #7D33B4;
+        padding: 24px 28px;
+        font-size: 24px; 
+        text-align: center;
+        border-radius: 5px;
+    } 
+
+ /* About section*/
+#whatis{
+        color:#FFBF00;
+        font-size: 40px;
+        text-align: center;
+        margin: 0 0 48px
+    } 
+
+.about{
+padding: 48px 24px 64px;
+    } 
+.about_content{
+display: grid;
+grid-template-columns: repeat(2, minmax(0, 1fr));
+column-gap: 100px;
+row-gap: 24px;
+max-width: 1200px;
+margin: 0 auto;
+grid-template-areas: 
+"one two"
+"gink gink"
+"three four";
+    } 
+
+.about_content p {
+margin: 0;
+line-height: 1.6;
+    } 
+#text1 {
+grid-area: one;
+text-align: left;
+    } 
+#text2 {
+grid-area: two;
+text-align: right;
+    } 
+#text3 {
+grid-area: three;
+text-align: left;
+    } 
+#text4 {
+grid-area: four;
+text-align: right;
+    } 
+
+.about_content #ginkgo{
+grid-area: gink;
+justify-self: center;
+width: 240px;
+max-width: 100%;
+height: auto;
+display: block;
+position:relative
+    } 
+.aboutwhole{
+display: grid;
+grid-template-columns: minmax(0, 1fr) 320px;
+align-items: center;
+max-width: 100%;
+gap: 32px;
+position: relative;
+    } 
+.about {
+min-width: 0;
+    } 
+#shamisenpic{
+width: 100%;
+height: auto;
+display: block;
+} 
+
+/* Links section */ 
+.links{
+        min-width: 0;
+        position:relative
+ } 
+    .links img{
+        display: block;
+        width: 100%;
+        height: auto
+    } 
+#tech{
+        position: absolute;
+        top: 40px;
+        left: 45px;
+        width: 120%;
+        font-size: 30px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+        color:#5A5040;
+} 
+#bachido{
+        position: absolute;
+        top: 1%;
+        left: 4%;
+        width: 150px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+} 
+#song{
+        position: absolute;
+        top: 145px;
+        left: 272px;
+        width: 120%;
+        font-size: 30px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+        color:#5A5040;
+} 
+#shamivibe{
+        position: absolute;
+        top: 7%;
+        left: 27%;
+        width: 100px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+} 
+#zaot{
+        position: absolute;
+        top: 300px;
+        left: 45px;
+        width: 135%;
+        font-size: 30px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+        color:#5A5040;
+} 
+#shamishop{
+        position: absolute;
+        top: 25%;
+        left: 7%;
+        width: 100px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+} 
+#desc{
+        position: absolute;
+        top: 3%;
+        left: 68%;
+        width: 250px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+        color:#5A5040;
+} 
+
+#tech-group, #song-group, #zao-group{
+display:flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+} 
+/*Contact bottom section*/
+.contact{
+background-color: #7D33B4;
+display: block;
+grid-template-columns: 1fr auto 1fr;
+padding: 24px 40px;
+color: #FFBF00;
+} 
+.contact .nav{
+background-color: #7D33B4;
+display: grid;
+grid-template-columns: 1fr auto 1fr;
+padding: 24px 40px;
+width: 100%;
+box-sizing: border-box;
+align-items: stretch;
+} 
+
+.icons{
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-self: center;
+gap: 16px;
+} 
+.icons a{
+display: block; 
+line-height: 0;
+border: solid 1px #FFBF00;
+} 
+.icons img{
+width: 40px;
+height: 40px;
+display:block
+} 
+.addressL{
+display: flex;
+flex-direction: column;
+text-align: left;
+justify-self: start;
+justify-content: space-between;
+} 
+.addressR{
+display: flex;
+flex-direction: column;
+text-align: right;
+justify-self: end;
+justify-content: space-between;
+} 
+.addressL ul, .addressR ul{
+list-style: none;
+padding: 0;
+display: flex;
+gap: 40px;
+margin: 0;
+margin-top: auto;
+} 
+.addressR ul{
+justify-content: flex-end;
+} 
+
+/*Zao (Types) page*/
+#linkszaos{
+        display: grid;
+        position: relative;
+        grid-template-columns: repeat(3,minmax(0,1fr));
+        gap: 30px;
+        width: 100%;
+        min-width: 0;
+    } 
+#linkszaos img{
+width: 100%;
+height: auto;
+display: block;
+    } 
+.emailfooter{
+display: none;
+    } 
+
+a:link{
+color: #E94709;
+    } 
+a:visited{
+color: #00aaff;
+    } 
+a:active{
+color: #FEF4F4;
+    } 
+a:hover{
+color: #884898;
+    } 
+
+@media only screen and (max-width:480px){
+/*optimized for iphone 18 pro max*/
+    .lightbox_notification{
+        width: 50px;
+        height: 25px;
+        background: #00aaff;
+        border-radius: 10px;
+        padding: 20px;
+        position: relative;
+    } 
+        .lightbox{
+        width: 100 vw;
+        height: 100 vh;
+        background: rgba(255, 255, 255, 0);
+        position: fixed;
+        z-index: 102;
+        top: 0px;
+        left: 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 3px;
+        color: #5A5040;
+    } 
+        .closeBtn{
+        position: absolute;
+        top: 5px;
+        right: 5px;
+    } 
+.nav{
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 8px 0;
+padding: 12px 6px;
+transform: translateX(-180px);
+    } 
+
+.nav .name{
+order: -1;
+width: 100%;
+text-align: center;
+font-size: 36px;
+    } 
+.nav .navL,
+.nav .navR{
+display: flex;
+flex-wrap: nowrap;
+gap: 6px;
+padding: 0;
+margin: 0;
+top: 0;
+    } 
+
+.hero{
+width: 100%
+    } 
+.hero img{
+height: 100vw;
+object-fit: cover;
+object-position: 28% center;
+    } 
+.haiku{
+top: 32%;
+left: 5%;
+width: 34%;
+font-size: 14px;
+    } 
+.learn{
+top:66%;
+left:5%;
+width: 28%;
+margin: 0;
+padding: 24px 5px;
+font-size: 11px;
+box-sizing: border-box;
+    }
+.about{
+padding: 24px 20px 32px;
+box-sizing: border-box;
+width: 100%;
+    }
+.aboutwhole {
+display: block;
+width: 100vw;
+min-width: 0;
+box-sizing: border-box;
+    }
+#whatis{
+font-size: 32px;
+text-align: left;
+margin: 0 0 24px;
+    }
+
+.about_content{
+display: grid;
+width: 100%;
+max-width: 100%;
+grid-template-columns: 1fr;
+gap: 24px;
+grid-template-areas: 
+"one"
+"two"
+"gink"
+"three"
+"four";
+}
+
+#text1, #text2, #text3, #text4{
+    text-align: left;
+    font-size: 16px;
+    line-height: 1.6;
+    }
+#ginkgo{
+width:140px;
+height: auto;
+justify-self: center;
+margin: 20px 0;
+    }
+
+#shamisenpic{
+display: none;
+    }
+#tech{
+        position: absolute;
+        top: 40px;
+        left: 45px;
+        width: 120%;
+        font-size: 20px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+        color:#5A5040;
+} 
+#bachido{
+        position: absolute;
+        top: 3%;
+        left: 5%;
+        width: 100px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+} 
+#song{
+        position: absolute;
+        top: 145px;
+        left: 220px;
+        width: 120%;
+        font-size: 20px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+        color:#5A5040;
+} 
+#shamivibe{
+        position: absolute;
+        top: 14%;
+        left: 27%;
+        width: 70px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+} 
+#zaot{
+        position: absolute;
+        top: 240px;
+        left: 33px;
+        width: 135%;
+        font-size: 20px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+        color:#5A5040;
+} 
+#shamishop{
+        position: absolute;
+        top: 30%;
+        left: 6%;
+        width: 70px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+} 
+#desc{
+        position: absolute;
+        top: 80%;
+        left: 5%;
+        width: 200px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+        color:#5A5040;
+} 
+.contact{
+        position: relative;
+} 
+.contact .nav{
+        visibility: hidden;
+} 
+.emailfooter{
+        display: block;
+        position: absolute;
+        top: 80px;
+        left: 120x;
+        text-align: center;
+        font-size: 16px;
+        width: 50px
+} 
+#linkszaos{
+display: flex;
+flex-direction: column;
+width: 100vw;
+align-items: center;
+gap: 24px;
+} 
+#linkszaos .links{
+width: 80%;
+} 
+#linkszaos img{
+width: 100%;
+height: auto;
+}
+#linkszaos .desc{
+position: static;
+text-align: center;
+}
+.zaodesc{
+width: 100vw;
+padding: 0 20px;
+box-sizing: border-box;
+line-height: 1.6;
+font-size: 16px;
+}
+}
+@media only screen and (min-width: 481px) and (max-width: 1200px){
+/*one small improvement for tablets*/
+    #song{
+        position: absolute;
+        top: 145px;
+        left: 315px;
+        width: 120%;
+        font-size: 30px;
+        margin: 0;
+        padding: 0;
+        border: none;
+        z-index: 100;
+        color:#5A5040;
+} 
+
+} 

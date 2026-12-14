@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to my Personal Site!</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body{
+            background-color: #97AC9F;
+
+            background:url(Images/lakehouselogo.png);
+            background-repeat:no-repeat;
+            background-attachment:fixed;
+            background-position:top;
+
+
+            -webkit-background-size: cover;
+            -moz-background-size: cover;
+            -o-background-size: cover;
+            background-size: cover;
+            padding: 15px;
+        }
+
+        #wrap{
+            background-color: rgba(4, 47, 37, 0.5);
+            color: #97AC9F;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="wrap">
+        <nav>
+            <div></div>
+            <ul>
+                <li>
+                    <a href="hw7.html">Home</a>
+                </li>
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </nav>
+        <header>
+            <h1>Contact Me</h1>
+        </header>
+        <main id="main1">
+            <form>
+                <table border="1" width="800px">
+                    <tr>
+                        <td Colspan="2">Please fill out this form to contact me :></td>
+                    </tr>
+                    <tr>
+                        <td width="25%">Name</td>
+                        <td><input class="inputField" type="text" name="userName" placeholder="Enter your full name"/> 
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="25%">
+                            Your preferred way of online communication
+                        </td>
+                        <td>
+                            <select name="className">
+                                <option value="null">--- select one ---</option>
+                                <option value="web">Email</option>
+                                <option value="python">Whatsapp</option>
+                                <option value="python">Instagram</option>
+                                <option value="python">Linkedin</option>
+                                <option value="python">Other</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td width="25%">
+                            Message
+
+                        </td>
+                        <td>
+                            <textarea name="userMessage" class="inputField" placeholder="Write a message"></textarea>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td Colspan="2">
+                            <input type="reset" value="Clear Form"/>
+                            <input type="submit" value="Send Message"/>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </main>
+        <footer id="footer">
+            <section id="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.57851186693!2d-73.99805092421983!3d40.727294236679676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25990028e4af9%3A0x5396b2c4898ec7b7!2s665%20Broadway%2C%20New%20York%2C%20NY%2010012!5e0!3m2!1sen!2sus!4v1790716777042!5m2!1sen!2sus" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </section>
+            <section id="socialmedia">
+                <a href="https://www.linkedin.com/in/mark-dekman" target="_blank"><img src="Images/linkedin.svg"/></a>
+                <a href="https://www.instagram.com/fedora_markd/" target="_blank"><img src="Images/instagram.svg"/></a>
+                <a href="https://youtube.com" target="_blank"><img src="Images/youtube.svg"/></a>
+                <a href="https://tiktok.com" target="_blank"><img src="Images/tiktok.svg"/></a>
+            </section>
+        </footer>
+
+
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

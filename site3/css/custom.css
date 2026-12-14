@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Michroma&display=swap');
+
+@font-face {
+  font-family: Innie;
+  src: url(../fonts/Techovier.ttf);
+}
+
+body{
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.col-4, .col-6, .col-12{
+border: solid 2px #AFCBD6;
+}
+
+#logo{
+font-family: Innie;
+font-size: 18pt;
+}
+
+.customRefineBtn{
+background-color: #1F4C7D;
+}
+
+.customRefineBtn:hover{
+color: #1F4C7D;
+background-color: #4D9ED3;
+}
+
+footer{
+min-height: 25vh;
+}
+
+footer a:link{
+font-size: 24pt;
+margin: 20pt;
+color: #8FE2FF;
+}
+footer a:visited{
+font-size: 24pt;
+margin: 20pt;
+color: #2E9E6B;
+}
+footer a:hover{
+font-size: 24pt;
+margin: 20pt;
+color: #6FB8E3;
+}
+
+.marginBottom{
+ margin-bottom: 100px;
+}
+
+.customCardTextHeight{
+ min-height: 220px ;
+}
+
+#kier{
+border: solid 2px #AFCBD6;
+justify-content: center;
+align-items: center;
+margin: 40px;
+}
+
+.marginBottom2{
+ margin-bottom: 50px;
+}
+.marginTop2{
+ margin-top: 50px;
+}
+
+.gifb{
+ padding:0;
+ display:block;
+ width:100%;
+ height: auto;
+ box-sizing: border-box;
+ aspect-ratio: 4/3;
+}
+#kier{
+border: solid 2px #AFCBD6;
+display: block;
+max-width: 100%;
+height: auto;
+margin: 0 auto;
+}
+.suggestedClusters{
+width:100px;
+margin:13px;
+font-size: 12px;
+}
+
+.refi{
+  width: 60%;
+}
+#purpl{
+  font-size: 20px;
+  padding: 14px 20px;
+}
+.row1{
+border: none !important;
+outline: none !important;
+}
+.row2{
+border: none !important;
+outline: none !important;
+}
+@media only screen and (max-width:480px){
+.desk{
+flex: 0 0 100%;
+max-width: 100%;
+}
+#chikaiba iframe{
+width: 350px;
+height: 170px;
+}
+#purpl{
+font-size: 18px;
+padding: 8px 16px;
+}
+.suggestedClusters{
+font-size: 14px;
+padding: 4px 8px;
+width: 100% !important;
+margin: 2px 0 !important;
+}
+}

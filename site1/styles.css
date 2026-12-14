@@ -1,0 +1,203 @@
+@font-face {
+    font-family: halloween;
+    src: url("fonts/alanwakeII.ttf");
+}
+
+@font-face {
+    font-family: kanaloa;
+    src: url("fonts/oxenfree.ttf");
+}
+
+@font-face {
+    font-family: deluxe;
+    src: url("fonts/archivo.ttf");
+}
+
+#curtain{
+background: #497C62;
+width: 100vw;
+height: 100vh;
+position:fixed;
+z-index: 1000;
+top: 0px;
+left: 0px;
+}
+
+body
+{
+    background-color: #97AC9F;
+
+    background-image: url(Images/alanwakedeluxe.jpg);
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+    background-position:top;
+
+
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    padding: 15px;
+
+    font-family: deluxe;
+ }
+
+
+#wrap{
+
+    border: solid 1px black;
+    background-color: rgba(255,255,255,0.4);
+    color:rgb(254,250,183);
+    width:1024px;
+    margin: 0 auto;
+    padding: 15px;
+ }
+
+ header h1{
+    font-family: halloween;
+    font-size: 60pt;
+ }
+
+nav ul{
+    border: solid 1px black;
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+
+}
+
+nav ul li{
+border: solid 0px black;
+flex-grow: 1;
+text-align:center;
+margin: 10px
+}
+
+nav ul li :link{
+    text-decoration: none;
+    font-family: kanaloa;
+    color: #D9D77A
+}
+
+nav ul li :hover{
+background:#140E0D
+}
+
+nav ul li :visited{
+    color:#E8DFCE
+}
+
+nav ul li :active{
+    background: #777D78;
+    color: #123C38
+}
+
+nav ul li :focus{
+    background:#140E0D
+}
+
+nav ul li a{
+display: block;
+padding: 10px 40px;
+text-decoration: none;
+}
+
+#main1{
+    border:solid 0px red;
+    display: flex;
+    margin-top: 80px;
+    margin-bottom: 80px;
+}
+
+#main1 p{
+    padding-left: 30px;
+}
+#main1 h1{
+    padding-left: 120px;
+}
+#main1 h3{
+    padding-left: 30px;
+}
+
+#aside{
+    border:solid 0px rgb(0, 255, 30)
+}
+#article{
+    border:solid 0px rgb(0, 255, 30);
+    position: relative;
+    right: -100vw;
+}
+
+#footer{
+    border:solid 0px red;
+    display:flex
+}
+
+#map{
+    border:solid 0px rgb(0, 255, 17);
+    flex-grow: 1;
+    min-width: 50%;
+    max-width: 50%;
+}
+
+#socialmedia a{
+    border:solid 0px rgb(0, 255, 17);
+    flex-grow: 1;
+    min-width: 50%;
+    max-width: 50%;
+    text-align: center;
+    margin: 20px;
+}
+
+footer img{
+    width: 60px;
+    height: 60px;
+}
+
+footer img{
+    width: 60px;
+    height: 60px;
+}
+
+#header{
+    color:#140E0D
+}
+
+.inputField{
+    background: rgba(12, 10, 19, 0.6);
+    height: 60px;
+    width: 100%;
+    font-size: 24pt;
+}
+
+table tr:hover{
+    background: rgba(75, 89, 91, 0.3)
+}
+
+#mrdoor{
+    display: block;
+    margin: 0 auto;
+    bottom:220px;
+    left: px;
+}
+#headerlogo{
+    display: inline-block;
+    position:relative;
+    left: -100vw;
+    width: 600px;
+    vertical-align: middle;
+    margin-left: 10px;
+    cursor: pointer;
+}
+#return{
+display:flex;
+align-items: center;
+}
+#synopsis{
+width: 45%;
+padding:20px;
+font-size: 22px;
+color: #D9D77A;
+display: none;
+}

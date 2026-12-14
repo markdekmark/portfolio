@@ -1,0 +1,571 @@
+/* =========================================================
+   Mark Dekman | Portfolio
+   style.css  (shared by all three pages)
+
+   Written MOBILE-FIRST: the styles at the top are for phones.
+   The media queries at the bottom add to them as the screen
+   gets wider (480px, 768px, 1024px).
+
+   Contents
+   1.  Variables (colors and fonts)
+   2.  Base
+   3.  Page panel
+   4.  Header and navigation
+   5.  Carousel (home page)
+   6.  Footer
+   7.  Resume pages: shared styles
+   8.  Resume pages: American format
+   9.  Resume pages: Europass format
+   10. Media queries
+   ========================================================= */
+
+
+/* ---------- 1. VARIABLES ---------- */
+:root {
+  --cream: #f3efb5;                       /* main text color */
+  --cream-bright: #fffbe0;                /* headings and hover */
+  --cream-soft: rgba(243, 239, 181, 0.75);/* dates and small notes */
+  --forest: #1d2421;                      /* shown if the image is missing */
+  --panel: rgba(70, 75, 72, 0.5);         /* 0.5 = panel transparency */
+  --bar: rgba(0, 0, 0, 0.6);              /* dark bars, buttons, resume sheet */
+  --line: #000;
+
+  --font-heading: "Oswald", sans-serif;
+  --font-body: "Jost", sans-serif;
+}
+
+
+/* ---------- 2. BASE ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;                 /* padding and borders count inside the width */
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("../css/images/blacklodge.webp");   /* your background picture */
+  background-size: cover;
+  background-position: center 70%;
+  background-color: var(--forest);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--cream);
+}
+
+/* Flexible media: never wider than the box it sits in */
+img,
+iframe {
+  max-width: 100%;
+}
+img {
+  height: auto;
+}
+
+
+
+/* ---------- 3. PAGE PANEL ---------- */
+.page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);  /* one column that is allowed to shrink */
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 81.25rem;                    /* 1300px */
+  margin: 0 auto;
+  padding: 1rem;
+  background-color: var(--panel);
+  border: 1px solid var(--line);
+}
+
+
+/* ---------- 4. HEADER AND NAVIGATION ---------- */
+.site-header {
+  display: grid;
+  gap: 1.25rem;
+}
+
+/* The three page links */
+.main-nav {
+  display: grid;
+  grid-template-columns: 1fr;             /* phone: links stacked */
+  border: 1px solid var(--line);
+}
+.main-nav a {
+  padding: 0.7rem 0.5rem;
+  color: var(--cream);
+  font-size: 1.05rem;
+  text-align: center;
+  text-decoration: none;
+}
+.main-nav a:hover {
+  color: var(--cream-bright);
+  background-color: var(--bar);
+}
+.main-nav a.active {                      /* the page you are on */
+  color: var(--cream-bright);
+  font-weight: 500;
+  background-color: var(--bar);
+}
+
+/* Greeting: big title + short text */
+.greeting {
+  display: grid;
+  grid-template-columns: 1fr;             /* phone: title above text */
+  gap: 0.75rem;
+}
+.greeting h1 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 9vw, 5rem);      /* grows with the screen */
+  font-weight: 700;
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: var(--cream-bright);
+}
+.greeting p {
+  margin: 0;
+  max-width: 34em;
+  font-size: 1.05rem;
+}
+
+
+/* ---------- 5. CAROUSEL (HOME PAGE) ---------- */
+.sites-carousel {
+  padding-bottom: 3.5rem;                 /* room for arrows and dots below the sites */
+}
+
+/* Bar above each website: title + buttons */
+.site-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.25rem 1rem;
+  padding: 0.5rem 0.75rem;
+  background-color: var(--bar);
+}
+.site-bar h2 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--cream-bright);
+}
+.site-text {
+  flex: 1;
+  min-width: 12rem;
+}
+.site-text p {
+  margin: 0;
+  font-size:0.9rem;
+}
+.site-links {
+  display: flex;
+  gap: 1rem;
+  margin-left: auto;
+}
+.site-links a {
+  color: var(--cream);
+  font-size: 0.9rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-links a:hover {
+  color: var(--cream-bright);
+  text-decoration: underline;
+}
+
+/* The window each website is shown in.
+   The width follows the page; the height follows the width
+   through aspect-ratio, so the carousel grows and shrinks
+   with the screen. */
+.site-frame {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;                    /* phone: tall window */
+  max-height: 75vh;
+  border: 1px solid var(--line);
+  background-color: #fff;
+}
+
+/* Arrows: moved below the websites so they never cover your links */
+.sites-carousel .carousel-control-prev,
+.sites-carousel .carousel-control-next {
+  top: auto;
+  bottom: 0.25rem;
+  width: 3rem;
+  height: 2.75rem;
+  background-color: var(--bar);
+  border-radius: 0.4rem;
+  opacity: 1;
+}
+.sites-carousel .carousel-control-prev:hover,
+.sites-carousel .carousel-control-next:hover {
+  background-color: #000;
+}
+
+/* Dots */
+.sites-carousel .carousel-indicators {
+  margin-bottom: 1rem;
+}
+.sites-carousel .carousel-indicators [data-bs-target] {
+  width: 2rem;
+  background-color: var(--cream);
+}
+
+
+/* ---------- 6. FOOTER ---------- */
+.site-footer {
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  text-align: center;
+}
+.social-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);  /* phone: 2 x 2 */
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+.social-links a {
+  display: block;
+  padding: 0.6rem 0.5rem;
+  color: var(--cream);
+  text-decoration: none;
+  background-color: var(--bar);
+  border-radius: 0.4rem;
+}
+.social-links a:hover {
+  color: var(--cream-bright);
+  background-color: #000;
+}
+.site-footer small {
+  opacity: 0.85;
+}
+
+
+/* ---------- 7. RESUME PAGES: SHARED STYLES ---------- */
+
+/* The dark "sheet" both resumes are written on */
+.resume {
+  padding: 1.25rem 1rem;
+  background-color: var(--bar);
+  border: 1px solid var(--line);
+}
+.resume-name {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 6vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+  text-transform: uppercase;
+  color: var(--cream-bright);
+}
+
+/* Section headings: EDUCATION, SKILLS, ... */
+.resume h3 {
+  margin: 1.75rem 0 0.75rem;
+  padding-bottom: 0.25rem;
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--cream-bright);
+  border-bottom: 1px solid var(--cream);
+}
+.resume h4 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--cream-bright);
+}
+.resume p {
+  margin: 0.35rem 0 0;
+}
+.resume ul {
+  margin: 0.35rem 0 0;
+  padding-left: 1.2rem;
+}
+.resume a {
+  color: var(--cream-bright);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+  overflow-wrap: anywhere;                /* long web addresses may break onto a new line */
+}
+.resume a:hover {
+  color: #fff;
+}
+.entry {
+  margin-top: 1rem;
+}
+
+
+/* ---------- 8. RESUME PAGES: AMERICAN FORMAT ----------
+   One column. Name and contacts centered at the top.
+   Each entry has the organization and place on one line,
+   and the role and date on the next. */
+.resume-american .resume-head {
+  text-align: center;
+}
+.pronouns {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 400;
+  text-transform: none;
+  color: var(--cream);
+}
+.resume .contact-line {
+  display: flex;
+  flex-direction: column;                 /* phone and tablet: one detail per line */
+  gap: 0.15rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Phone: place and date sit under the organization and role */
+.entry-row {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+.entry-place,
+.entry-date {
+  font-size: 0.95rem;
+  color: var(--cream-soft);
+}
+.entry-role {
+  font-style: italic;
+}
+.entry-note {
+  font-size: 0.97rem;
+}
+.skill-line strong,
+.entry-note strong {
+  font-weight: 500;
+  color: var(--cream-bright);
+}
+
+
+/* ---------- 9. RESUME PAGES: EUROPASS FORMAT ----------
+   Personal information block at the top.
+   Each entry has its dates and place in a separate column
+   (beside the text on wide screens, above it on phones). */
+.personal-info {
+  display: grid;
+  grid-template-columns: 1fr;             /* phone: one detail per line */
+  gap: 0.3rem 1.5rem;
+  margin: 0.75rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--cream);
+}
+.personal-info div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.4rem;
+}
+.personal-info dt {
+  font-weight: 500;
+  color: var(--cream-bright);
+}
+.personal-info dd {
+  margin: 0;
+}
+
+/* Dates and place */
+.entry-meta {
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--cream-soft);
+}
+.entry-meta span {
+  display: block;
+}
+.resume-europass .entry-meta {
+  margin: 0 0 0.2rem;
+}
+
+/* Title in capitals, organization in normal text after it */
+.entry-title {
+  text-transform: uppercase;
+}
+.entry-title span {
+  font-weight: 400;
+  text-transform: none;
+  color: var(--cream);
+}
+.entry-extra {
+  font-size: 0.95rem;
+}
+.entry-extra strong {
+  font-weight: 500;
+  color: var(--cream-bright);
+}
+
+/* Language table */
+.language-line strong {
+  text-transform: uppercase;
+  color: var(--cream-bright);
+}
+.table-scroll {
+  margin-top: 0.75rem;
+  overflow-x: auto;                       /* table scrolls sideways if the screen is too small */
+}
+.language-table {
+  width: 100%;
+  min-width: 30rem;
+  border-collapse: collapse;
+  text-align: center;
+}
+.language-table th,
+.language-table td {
+  padding: 0.45rem 0.5rem;
+  border-bottom: 1px solid rgba(243, 239, 181, 0.3);
+}
+.language-table thead th {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--cream-bright);
+}
+.language-table thead tr:first-child th {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.language-table tbody th {
+  font-weight: 500;
+  text-align: left;
+  text-transform: uppercase;
+  color: var(--cream-bright);
+}
+.language-table tbody tr:nth-child(odd) {
+  background-color: rgba(243, 239, 181, 0.08);
+}
+.table-note {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--cream-soft);
+}
+
+/* Skills shown as tags */
+.resume .skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  padding-left: 0;
+  list-style: none;
+}
+.skill-tags li {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--cream-soft);
+  border-radius: 1rem;
+  font-size: 0.95rem;
+}
+
+
+/* ---------- 10. MEDIA QUERIES ---------- */
+
+/* Large phones: 480px and wider */
+@media (min-width: 480px) {
+  .page {
+    padding: 1.25rem;
+  }
+  .main-nav {
+    grid-template-columns: repeat(3, 1fr);  /* links side by side */
+  }
+  .site-bar h2 {
+    font-size: 1.1rem;
+  }
+  .site-frame {
+    aspect-ratio: 1 / 1;                  /* square window */
+  }
+  .resume {
+    padding: 1.5rem 1.25rem;
+  }
+  .personal-info {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Tablets: 768px and wider */
+@media (min-width: 768px) {
+  .page {
+    width: 94%;
+    margin: 2rem auto;
+    padding: 1.5rem;
+  }
+  .greeting {
+    grid-template-columns: 2fr 1fr;       /* title | text side by side */
+    gap: 1.5rem;
+    align-items: end;
+  }
+  .site-frame {
+    aspect-ratio: 4 / 3;
+  }
+  .social-links {
+    grid-template-columns: repeat(4, 1fr);  /* all four in one row */
+  }
+  .resume {
+    padding: 2rem;
+  }
+
+  /* American: place and date move to the right edge */
+  .entry-row {
+    grid-template-columns: 1fr auto;
+    gap: 1rem;
+    align-items: baseline;
+  }
+  .entry-place,
+  .entry-date {
+    text-align: right;
+  }
+
+  /* Europass: dates in a left column, text in a right column */
+  .resume-europass .entry {
+    display: grid;
+    grid-template-columns: 12rem minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+  .resume-europass .entry-meta {
+    margin: 0.1rem 0 0;
+  }
+}
+
+/* Desktops: 1024px and wider */
+@media (min-width: 1024px) {
+  body {
+    background-attachment: fixed;         /* image stays still while the page scrolls */
+  }
+  .page {
+    gap: 2rem;
+    padding: 2rem;
+  }
+  .greeting p {
+    font-size: 1.15rem;
+  }
+  .site-frame {
+    aspect-ratio: 16 / 9;                 /* wide window */
+    max-height: 80vh;
+  }
+  .resume {
+    padding: 2.5rem 3rem;
+  }
+
+  /* American: contact details on one line with "|" between them */
+  .resume .contact-line {
+    flex-direction: row;
+    justify-content: center;
+    gap: 0.6rem;
+  }
+  .contact-line li + li::before {
+    content: "|";
+    margin-right: 0.6rem;
+    color: var(--cream-soft);
+  }
+  .personal-info {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
